@@ -1,0 +1,38 @@
+[project]
+name = "workmate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pytest>=9.0.1",
+    "ruff>=0.14.6",
+    "tabulate>=0.9.0",
+]
+
+[tool.ruff]
+line-length = 88
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "W",
+    "F",
+    "I",
+    "B",
+    "C4",
+    "UP",
+]
+ignore = [
+    "E501",
+    "B008",
+    "C901",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["reports"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
